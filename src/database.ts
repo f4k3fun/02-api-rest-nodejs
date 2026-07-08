@@ -16,3 +16,5 @@ export const config: Knex.Config = {
 }
 
 export const knexx = knex({...config})
+
+export const TRANSACTIONS_TABLE = 'transactions'
