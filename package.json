@@ -10,6 +10,7 @@
     "dev": "npx tsx watch src/server.ts",
     "knex": "node --import tsx ./node_modules/.bin/knex",
     "test": "npx vitest",
+    "test:coverage": "npx vitest run --coverage",
     "build": "tsup src"
   },
   "keywords": [],
@@ -31,11 +32,12 @@
     "@rocketseat/eslint-config": "^2.2.2",
     "@types/node": "^25.9.2",
     "@types/supertest": "^7.2.0",
+    "@vitest/coverage-v8": "^4.1.8",
     "eslint": "^8.57.1",
+    "sqlite3": "^6.0.1",
     "supertest": "^7.2.2",
     "tsup": "^8.5.1",
     "tsx": "^4.22.4",
-    "typescript": "^6.0.3",
-    "sqlite3": "^6.0.1"
+    "typescript": "^6.0.3"
   }
 }
