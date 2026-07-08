@@ -3,6 +3,7 @@ import { z } from 'zod';
 import { knexx } from '../database.js';
 import { randomUUID } from 'node:crypto';
 import { checkSessionIdExist } from '../middlewares/check-session-id-exists.js';
+import { env } from '../env/index.js';
 
 export async function transactionsRoutes(app: FastifyInstance) {
   app.get('/', {
@@ -62,6 +63,9 @@ export async function transactionsRoutes(app: FastifyInstance) {
       reply.cookie('sessionId', sessionId, {
         path: '/',
         maxAge: 60 * 60 * 24 * 7, // 7 days
+        httpOnly: true,
+        sameSite: 'lax',
+        secure: env.NODE_ENV === 'production',
       })
     } 
 

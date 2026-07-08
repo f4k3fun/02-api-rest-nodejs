@@ -17,14 +17,11 @@
   "license": "ISC",
   "type": "module",
   "dependencies": {
-    "-": "^0.0.1-security.1",
     "@fastify/cookie": "^11.0.2",
-    "D": "^1.0.0",
     "dotenv": "^17.4.2",
     "fastify": "^5.8.5",
     "knex": "^3.2.10",
     "pg": "^8.21.0",
-    "vitest": "^4.1.8",
     "zod": "^4.4.3"
   },
   "devDependencies": {
@@ -36,6 +33,7 @@
     "tsup": "^8.5.1",
     "tsx": "^4.22.4",
     "typescript": "^6.0.3",
-    "sqlite3": "^6.0.1"
+    "sqlite3": "^6.0.1",
+    "vitest": "^4.1.8"
   }
 }
